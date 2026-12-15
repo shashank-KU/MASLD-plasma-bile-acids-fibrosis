@@ -8,7 +8,7 @@
   <img alt="R" src="https://img.shields.io/badge/R-%E2%89%A5%204.3-276DC3?logo=r&logoColor=white">
   <img alt="Bioconductor limma" src="https://img.shields.io/badge/Bioconductor-limma-1f8a70">
   <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg">
-  <img alt="Status" src="https://img.shields.io/badge/manuscript-submitted-orange">
+  <img alt="Status" src="https://img.shields.io/badge/manuscript-in%20preparation-orange">
   <img alt="Registry" src="https://img.shields.io/badge/ClinicalTrials.gov-NCT04442334-005EB8">
 </p>
 
@@ -29,7 +29,7 @@ This repository contains the complete R analysis behind:
 
 > **Gupta S**, Barbosa JMG, Chaker J, Duberg D, Romero-Gómez M, Schattenberg JM, Ratziu V, Bugianesi E, Anstee QM, Hyötyläinen T, **Orešič M**.
 > *Plasma conjugated bile acids mark liver fibrosis independently of steatosis and activity and change with liver stiffness in MASLD.*
-> Manuscript submitted, 2026.
+> Manuscript in preparation.
 
 One R Markdown file reproduces every figure, table and number in the paper and its supplement.
 
