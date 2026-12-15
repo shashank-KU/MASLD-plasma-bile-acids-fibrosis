@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Plasma conjugated bile acids mark liver fibrosis in MASLD: analysis code"
+type: software
+license: MIT
+authors:
+  - family-names: Gupta
+    given-names: Shashank
+    affiliation: "Örebro University, Sweden"
+preferred-citation:
+  type: article
+  title: "Plasma conjugated bile acids mark liver fibrosis independently of steatosis and activity and change with liver stiffness in MASLD"
+  authors:
+    - family-names: Gupta
+      given-names: Shashank
+    - family-names: Orešič
+      given-names: Matej
+  journal: "Manuscript submitted"
+  year: 2026

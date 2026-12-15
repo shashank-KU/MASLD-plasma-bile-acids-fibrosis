@@ -1,0 +1,22 @@
+# Individual-level data and all outputs stay local (registry data-access agreement)
+data/*
+!data/README.md
+!data/.gitkeep
+results/*
+!results/.gitkeep
+*KEEP_LOCAL*
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*_cache/
+*_files/
+analysis/*.html
+analysis/*.md
+!analysis/README.md
+
+# OS
+.DS_Store
+Thumbs.db
+~$*
